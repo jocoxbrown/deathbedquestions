@@ -1,0 +1,5 @@
+{% if site.google_analytics and jekyll.environment == "production" %}<div class="cookie-banner" id="cookie-banner" role="dialog" aria-labelledby="cookie-title" aria-describedby="cookie-text" hidden>
+<p class="cookie-title" id="cookie-title">Can we use analytics cookies?</p>
+<p id="cookie-text">We’d like to use Google Analytics to see how people find and use this site, so we can improve it. These cookies are only set if you accept. <a href="{{ site.baseurl }}/privacy-policy/">Privacy policy</a></p>
+<div class="cookie-actions"><button type="button" class="cookie-accept" data-consent="granted">Accept</button><button type="button" class="cookie-reject" data-consent="denied">Reject</button></div>
+</div>{% endif %}

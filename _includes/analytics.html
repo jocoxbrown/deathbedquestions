@@ -1,0 +1,4 @@
+{% if site.google_analytics and jekyll.environment == "production" %}<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+window.dbqGA={id:{{ site.google_analytics | jsonify }},on:false,decks:{ {% for d in site.data.decks %}{% assign asin = d.amazon | split: "/dp/" | last | split: "?" | first %}{{ asin | jsonify }}:{{ d.name | jsonify }}{% unless forloop.last %},{% endunless %}{% endfor %} },
+load:function(){if(this.on)return;this.on=true;window['ga-disable-'+this.id]=false;gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'granted'});gtag('js',new Date());gtag('config',this.id);var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+encodeURIComponent(this.id);document.head.appendChild(s);}};
+try{if(localStorage.getItem('dbq-analytics')==='granted')dbqGA.load();}catch(e){}</script>{% endif %}
