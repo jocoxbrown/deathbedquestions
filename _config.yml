@@ -4,6 +4,9 @@ url: https://deathbedquestions.com
 baseurl: ""
 permalink: /writings/:title/
 timezone: Europe/London
+# Google Analytics 4 measurement ID. It only loads after a visitor accepts
+# the cookie banner, and only on the live site (production builds).
+google_analytics: G-J8B7BWBFJB
 plugins:
   - jekyll-feed
   - jekyll-sitemap

@@ -44,3 +44,10 @@ Each page sets its search details at the top of its file:
 - `title`: shown in the browser tab and as the Google headline, followed by " | Death Bed Questions".
 - `seo_title`: optional. When set, it is used as the whole title instead (the homepage uses this). Keep it under about 60 characters.
 - `description`: the snippet Google usually shows under the headline. Aim for 120–155 characters.
+
+## Analytics and the cookie banner
+
+Google Analytics 4 (measurement ID `G-J8B7BWBFJB`, set as `google_analytics` in `_config.yml`) only loads after a visitor clicks **Accept** on the cookie banner. Rejecting keeps it off and removes any `_ga` cookies. Visitors can change their choice from **Cookie settings** in the footer. The choice is stored in local storage under `dbq-analytics`.
+
+- **Live site only:** the tag and banner appear only in production builds, so GitHub Pages includes them and local previews don't. To see them locally, build with `JEKYLL_ENV=production`.
+- **Amazon clicks:** clicks on any Amazon link are sent as an `amazon_click` event with two details: `deck_name` (for example "Roots & Heritage") and `placement` (header, hero, deck or page).
