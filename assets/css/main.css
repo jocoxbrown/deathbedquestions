@@ -1389,3 +1389,23 @@ html{scroll-behavior:smooth}
 .sf-cookie button{padding:0;border:0;background:none;color:inherit;font:inherit;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
 @media(max-width:600px){.cookie-banner{left:12px;bottom:12px;width:calc(100% - 24px);padding:18px 18px 20px}}
 @media(prefers-reduced-motion:reduce){.cookie-banner{transition:none}}
+/* Cookie banner: a full-width bar on tablets and laptops so it isn't missed */
+@media(min-width:601px){.cookie-banner{left:0;bottom:0;width:100%;padding:28px 40px 30px;border:0;border-top:3px solid var(--hp-olive);border-radius:20px 20px 0 0;box-shadow:0 -16px 48px rgba(40,30,15,.22);font-size:16.5px;translate:0 24px}
+.cookie-banner .cookie-title{margin-bottom:8px;font-size:24px}
+.cookie-actions{gap:14px;margin-top:20px}
+.cookie-actions button{flex:0 0 auto;width:170px;height:54px;font-size:17px}}
+@media(min-width:1000px){.cookie-banner{display:flex;align-items:center;justify-content:center;gap:56px;padding:34px max(48px,calc((100% - 1200px)/2)) 36px}
+.cookie-copy{flex:1 1 auto;max-width:720px}
+.cookie-banner .cookie-title{font-size:27px}
+.cookie-actions{flex:0 0 auto;margin-top:0}
+.cookie-actions button{width:180px;height:58px}}
+/* Olive banner so it stands out against the cream page */
+.cookie-banner{background:var(--hp-olive-text);border-color:transparent;color:#f4f0e6}
+.cookie-banner .cookie-title{color:#fff}
+.cookie-banner a{color:#fff}
+.cookie-accept{background:var(--hp-cream);color:var(--hp-ink)}
+.cookie-accept:hover{filter:none;background:#fff}
+.cookie-reject{border-color:var(--hp-cream);color:#fff}
+.cookie-reject:hover{background:var(--hp-cream);color:var(--hp-ink)}
+.cookie-actions button:focus-visible{outline-color:#fff}
+@media(min-width:601px){.cookie-banner{border-top:0}}
