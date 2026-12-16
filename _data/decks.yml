@@ -204,7 +204,8 @@
   name: "The Essential Collection"
   box: /assets/images/boxes/box-the-mixed-deck-essentials-collection.webp
   color: "#999a7f"
-  amazon: https://www.amazon.co.uk/dp/B0HFTBFHD3?th=1
+  # Amazon Attribution link, so Amazon can report sales that came from this website
+  amazon: "https://www.amazon.co.uk/dp/B0HFTBFHD3?maas=maas_adg_81A08D306CFCB28E36C0A477B85203EB_afap_abs&ref_=aa_maas&tag=maas"
   description: "A curated starting point: 52 cards specially selected from across all six decks."
   explores: "questions drawn from all six decks"
   intro: "The Essential Collection contains a curated selection from the six themes; it is not an additional set of completely different questions."
